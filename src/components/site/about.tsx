@@ -16,6 +16,7 @@ const CREDENTIALS = [
       "وکیل پایه یک دادگستری",
       "قبولی در آزمون وکالت سال ۱۴۰۲",
       "فعالیت حرفه‌ای مستقل از سال ۱۴۰۲",
+      "سابقه حقوقی از سال ۱۳۹۲ تا امروز",
     ],
   },
   {
@@ -42,8 +43,8 @@ export function About() {
             </Reveal>
             <Reveal delay={0.08}>
               <h2 className="text-3xl md:text-5xl font-extrabold leading-tight text-stone-100">
-                مسیر حرفه‌ای؛ از کارشناسی دادگاه
-                <span className="text-gold-gradient"> تا وکالت پایه یک</span>
+                وکیل با تجربه دزفول؛
+                <span className="text-gold-gradient"> از کارشناسی دادگاه تا وکالت پایه یک</span>
               </h2>
             </Reveal>
 
@@ -51,8 +52,8 @@ export function About() {
               <div className="relative mt-8 rounded-3xl border border-gold-500/15 bg-ink-900/60 p-6 md:p-8">
                 <Quote className="absolute top-6 left-6 h-8 w-8 text-gold-500/25" aria-hidden="true" />
                 <p className="text-base md:text-lg leading-9 text-stone-300">
-                  وکیل پایه یک دادگستری با کارشناسی ارشد حقوق خصوصی و بیش از یک دهه تجربه عملی
-                  از سال <strong className="text-gold-300">۱۳۹۲</strong> تاکنون در محیط‌های قضایی،
+                  وکیل پایه یک دادگستری با کارشناسی ارشد حقوق خصوصی و بیش از ۱۲ سال تجربه عملی
+                  از سال <strong className="text-gold-300">۱۳۹۲</strong> تا امروز در محیط‌های قضایی،
                   کارشناسی و وکالتی. دارای سابقه همکاری با کارشناس دادگاه و وکیل دادگستری،
                   با شناخت دقیق از فرآیند رسیدگی، ارزیابی ادله، کارشناسی پرونده و دفاع حقوقی.
                 </p>

@@ -10,7 +10,7 @@ const NAV_ITEMS = [
   { href: "#about", label: "درباره من" },
   { href: "#practice", label: "حوزه‌های وکالت" },
   { href: "#journey", label: "سوابق حرفه‌ای" },
-  { href: "#skills", label: "مهارت‌ها" },
+  { href: "#articles", label: "مقالات" },
   { href: "#faq", label: "پرسش‌های متداول" },
   { href: "#contact", label: "تماس و مشاوره" },
 ];
@@ -23,8 +23,24 @@ export function Navbar() {
     const onScroll = () => setScrolled(window.scrollY > 24);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    return () => window.removeEventListener("scroll", onScroll, { passive: true });
   }, []);
+
+  /**
+   * Explicit smooth-scroll for in-page navigation. The default browser
+   * fragment scroll gets canceled on mobile when the menu unmounts
+   * (AnimatePresence exit), so we scroll manually instead.
+   */
+  const handleAnchor = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    const el = document.querySelector(href);
+    if (!el) return;
+    e.preventDefault();
+    if (open) setOpen(false);
+    requestAnimationFrame(() => {
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+      window.history.replaceState(null, "", href);
+    });
+  };
 
   return (
     <header
@@ -54,6 +70,7 @@ export function Navbar() {
               <a
                 key={item.href}
                 href={item.href}
+                onClick={(e) => handleAnchor(e, item.href)}
                 className="relative px-3 py-2 text-sm text-stone-300 hover:text-gold-300 transition-colors after:absolute after:bottom-0 after:right-3 after:left-3 after:h-px after:bg-gold-500/70 after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:duration-300 after:origin-right"
               >
                 {item.label}
@@ -107,7 +124,7 @@ export function Navbar() {
                 <motion.a
                   key={item.href}
                   href={item.href}
-                  onClick={() => setOpen(false)}
+                  onClick={(e) => handleAnchor(e, item.href)}
                   initial={{ opacity: 0, x: 16 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: 0.05 * i }}

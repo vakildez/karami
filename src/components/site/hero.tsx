@@ -119,6 +119,9 @@ export function Hero() {
             >
               <span className="text-stone-100">افسانه </span>
               <span className="text-gold-gradient">کرمی</span>
+              <span className="mt-3 block text-2xl sm:text-3xl md:text-[2.6rem] font-bold leading-snug text-stone-200">
+                وکیل با تجربه <span className="text-gold-gradient">دزفول</span>
+              </span>
             </motion.h1>
 
             <motion.p
@@ -139,7 +142,8 @@ export function Hero() {
               className="mt-6 max-w-xl mx-auto lg:mx-0 text-base md:text-lg leading-8 text-stone-400"
             >
               به‌عنوان <strong className="text-gold-300 font-bold">وکیل با تجربه دزفول</strong>،
-              بیش از یک دهه در محیط‌های قضایی، کارشناسی و وکالتی فعالیت کرده‌ام؛ از مشاوره اولیه
+              از سال <strong className="text-gold-300 font-bold">۱۳۹۲</strong> تا امروز بیش از
+              ۱۲ سال در محیط‌های قضایی، کارشناسی و وکالتی فعالیت کرده‌ام؛ از مشاوره اولیه
               و تنظیم دادخواست تا دفاع در دادگاه و اجرای حکم، مسیر حقوقی شما را دقیق و شفاف همراهی می‌کنم.
             </motion.p>
 
@@ -179,7 +183,7 @@ export function Hero() {
               </li>
               <li className="flex items-center gap-2 rounded-full border border-white/8 bg-ink-900/70 px-4 py-2.5 text-sm text-stone-300">
                 <Scale className="h-4 w-4 text-gold-400" aria-hidden="true" />
-                بیش از یک دهه تجربه از ۱۳۹۲
+                سابقه حقوقی از ۱۳۹۲ تا امروز
               </li>
               <li className="flex items-center gap-2 rounded-full border border-white/8 bg-ink-900/70 px-4 py-2.5 text-sm text-stone-300">
                 <GraduationCap className="h-4 w-4 text-gold-400" aria-hidden="true" />

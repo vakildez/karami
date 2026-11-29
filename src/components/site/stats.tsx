@@ -12,8 +12,8 @@ type Stat = {
 };
 
 const STATS: Stat[] = [
-  { value: 1392, label: "آغاز فعالیت حرفه‌ای در محیط قضایی" },
-  { value: 10, suffix: "+", label: "سال تجربه عملی حقوقی" },
+  { value: 1392, label: "شروع سابقه حرفه‌ای در محیط قضایی" },
+  { value: 12, suffix: "+", label: "سال تجربه حقوقی؛ از ۱۳۹۲ تا امروز" },
   { value: 1402, label: "آغاز وکالت مستقل با پروانه پایه یک" },
   { value: 6, label: "حوزه تمرکز و تخصص حرفه‌ای" },
 ];
@@ -41,7 +41,7 @@ function Counter({ value, suffix }: { value: number; suffix?: string }) {
 
   return (
     <span ref={ref} className="tabular-nums" dir="ltr">
-      {display.toLocaleString("fa-IR")}
+      {display.toLocaleString("fa-IR", { useGrouping: false })}
       {suffix ? (
         <span className="text-gold-400">{suffix}</span>
       ) : null}

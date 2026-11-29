@@ -8,6 +8,7 @@ const QUICK_LINKS = [
   { href: "#practice", label: "حوزه‌های وکالت" },
   { href: "#journey", label: "سوابق حرفه‌ای" },
   { href: "#skills", label: "مهارت‌ها" },
+  { href: "#articles", label: "مقالات حقوقی" },
   { href: "#faq", label: "پرسش‌های متداول" },
   { href: "#contact", label: "تماس و مشاوره" },
 ];
@@ -37,8 +38,9 @@ export function Footer() {
               </div>
             </div>
             <p className="mt-4 text-sm leading-7 text-stone-400 max-w-sm">
-              وکیل با تجربه دزفول؛ مشاوره حقوقی، پذیرش و مدیریت پرونده‌های حقوق خصوصی،
-              قراردادها، دعاوی ملکی و خانوادگی در دزفول و استان خوزستان.
+              وکیل با تجربه دزفول با بیش از ۱۲ سال سابقه حقوقی از سال ۱۳۹۲ تا امروز؛
+              مشاوره حقوقی، پذیرش و مدیریت پرونده‌های حقوق خصوصی، قراردادها، دعاوی ملکی
+              و خانوادگی، مطالبات و اجرای احکام در دزفول و استان خوزستان.
             </p>
           </div>
 
@@ -81,7 +83,7 @@ export function Footer() {
         <div className="mt-10 gold-hairline" aria-hidden="true" />
 
         <div className="pt-6 pb-16 sm:pb-0 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone-500">
-          <p>© {getFaYear()} افسانه کرمی — وکیل پایه یک دادگستری. تمامی حقوق محفوظ است.</p>
+          <p>© {getFaYear()} افسانه کرمی — وکیل با تجربه دزفول، وکیل پایه یک دادگستری. تمامی حقوق محفوظ است.</p>
           <p>پذیرش پرونده و مشاوره حقوقی در دزفول و استان خوزستان</p>
         </div>
       </div>

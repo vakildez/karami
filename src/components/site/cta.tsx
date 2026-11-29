@@ -40,7 +40,7 @@ export function CtaBanner() {
                 transition={{ duration: 0.8, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
                 className="mt-4 text-stone-300 md:text-lg"
               >
-                یک تماس کوتاه، شروع مسیر حقوقی روشن برای شماست.
+                وکیل با تجربه دزفول با سابقه فعالیت از سال ۱۳۹۲ تا امروز؛ یک تماس کوتاه، شروع مسیر حقوقی روشن برای شماست.
               </motion.p>
 
               <motion.div
