@@ -5,11 +5,68 @@ import { About } from "@/components/site/about";
 import { PracticeAreas } from "@/components/site/practice-areas";
 import { Journey } from "@/components/site/journey";
 import { Skills } from "@/components/site/skills";
+import { Faq } from "@/components/site/faq";
+import { LegalTips } from "@/components/site/legal-tips";
 import { CtaBanner } from "@/components/site/cta";
 import { Contact } from "@/components/site/contact";
 import { Footer } from "@/components/site/footer";
 import { FloatingCall } from "@/components/site/floating-call";
 import { ScrollProgress } from "@/components/site/scroll-progress";
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "چگونه می‌توانم از خدمات وکیل پایه یک دادگستری در دزفول استفاده کنم؟",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "کافی است از طریق شماره ۰۹۳۹۱۸۰۶۳۵۵ تماس بگیرید یا فرم درخواست مشاوره را در سایت تکمیل کنید. پس از بررسی مختصر موضوع، جلسه مشاوره در دفتر وکالت واقع در دزفول، خیابان شریعتی هماهنگ می‌شود.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "حق‌الوکاله و هزینه‌های پرونده چگونه محاسبه می‌شود؟",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "حق‌الوکاله بر اساس تعرفه مصوب کانون وکلای دادگستری، نوع دعوا، ارزش خواسته و میزان پیچیدگی پرونده تعیین می‌شود و در جلسه مشاوره اولیه به‌صورت شفاف اعلام می‌گردد.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "آیا پرونده‌های خارج از دزفول هم پذیرش می‌شود؟",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "بله؛ فعالیت حرفه‌ای در دزفول متمرکز است اما پذیرش پرونده در سراسر استان خوزستان و دعاوی مطرح در دیگر محاکم کشور نیز انجام می‌شود.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "تفاوت وکیل پایه یک دادگستری با سایر اشخاصی که مشاوره حقوقی می‌دهند چیست؟",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "وکیل پایه یک دادگستری پس از قبولی در آزمون وکالت، دوره کارآموزی و اخذ پروانه از کانون وکلای دادگستری، مجاز به اقامه دعوا و دفاع در تمامی محاکم است.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "برای مطالبه وجه از روی چک یا سفته چه مراحلی طی می‌شود؟",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "ابتدا مستندات بررسی و اظهارنامه ارسال می‌شود؛ سپس دادخواست مطالبه وجه یا شکوائیه تنظیم می‌گردد و پس از صدور حکم، مرحله اجرا و توقیف اموال مدیون پیگیری می‌شود.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "برای اولین جلسه مشاوره چه مدارکی همراه بیاورم؟",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "هر سند مرتبط با موضوع از قبیل قراردادها، چک و سفته، اسناد مالکیت، مکاتبات اداری و ابلاغیه‌های قضایی.",
+      },
+    },
+  ],
+};
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -84,6 +141,10 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
       <ScrollProgress />
       <Navbar />
       <main className="flex-1">
@@ -94,6 +155,8 @@ export default function Home() {
         <PracticeAreas />
         <Journey />
         <Skills />
+        <LegalTips />
+        <Faq />
         <CtaBanner />
         <Contact />
       </main>

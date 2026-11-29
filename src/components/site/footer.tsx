@@ -8,6 +8,7 @@ const QUICK_LINKS = [
   { href: "#practice", label: "حوزه‌های وکالت" },
   { href: "#journey", label: "سوابق حرفه‌ای" },
   { href: "#skills", label: "مهارت‌ها" },
+  { href: "#faq", label: "پرسش‌های متداول" },
   { href: "#contact", label: "تماس و مشاوره" },
 ];
 
