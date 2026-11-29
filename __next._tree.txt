@@ -1,0 +1,4 @@
+:HL["/karami/_next/static/chunks/f482ddd2ddc45584.css","style"]
+:HL["/karami/_next/static/chunks/5dd5aba4415aebbc.css","style"]
+:HC["/",""]
+0:{"buildId":"sndJyCuqD_tLc4gMtCJLh","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
