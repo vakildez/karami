@@ -23,7 +23,7 @@ rsync -a --exclude .git --exclude .next --exclude node_modules --exclude db \
 cp -al node_modules "$WORK/site/node_modules" 2>/dev/null || cp -a node_modules "$WORK/site/node_modules"
 
 mv "$WORK/site/src/app/api" "$WORK/api-backup"
-( cd "$WORK/site" && STATIC_EXPORT=1 NEXT_PUBLIC_SITE_URL="$SITE_URL" bunx next build )
+( cd "$WORK/site" && STATIC_EXPORT=1 NEXT_PUBLIC_SITE_URL="$SITE_URL" NEXT_PUBLIC_ASSET_BASE="/$REPO" bunx next build )
 mv "$WORK/api-backup" "$WORK/site/src/app/api"
 
 # 2. publish ./out to the orphan gh-pages branch

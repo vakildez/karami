@@ -4,6 +4,7 @@ import { useRef } from "react";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { Scale, Phone, MapPin, BadgeCheck, GraduationCap, ChevronDown, ArrowLeft } from "lucide-react";
+import { asset } from "@/lib/asset";
 
 /** Deterministic particle positions (avoids SSR hydration mismatch) */
 const PARTICLES = [
@@ -207,7 +208,7 @@ export function Hero() {
 
               <figure className="relative overflow-hidden rounded-[2rem] border border-gold-500/35 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.8)]">
                 <Image
-                  src="/images/afsaneh-karami.jpg"
+                  src={asset("/images/afsaneh-karami.jpg")}
                   alt="افسانه کرمی، وکیل پایه یک دادگستری در دفتر وکالت خود در دزفول"
                   width={1280}
                   height={853}

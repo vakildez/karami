@@ -4,6 +4,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 import { Phone, CalendarCheck } from "lucide-react";
 import { Reveal } from "./reveal";
+import { asset } from "@/lib/asset";
 
 export function CtaBanner() {
   return (
@@ -13,7 +14,7 @@ export function CtaBanner() {
           <div className="relative overflow-hidden rounded-[2.5rem] border border-gold-500/35">
             {/* Marble texture bg */}
             <Image
-              src="/images/gold-marble.jpg"
+              src={asset("/images/gold-marble.jpg")}
               alt=""
               fill
               className="object-cover opacity-45"
