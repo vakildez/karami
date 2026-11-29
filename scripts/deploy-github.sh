@@ -27,8 +27,12 @@ mv "$WORK/site/src/app/api" "$WORK/api-backup"
 mv "$WORK/api-backup" "$WORK/site/src/app/api"
 
 # 2. publish ./out to the orphan gh-pages branch
-cd "$WORK/site/out"
-touch .nojekyll
+#    (out/ is wiped on every build, so the git repo lives in a separate dir)
+PAGES_DIR="$WORK/pages"
+mkdir -p "$PAGES_DIR"
+cp -r "$WORK/site/out/." "$PAGES_DIR/"
+touch "$PAGES_DIR/.nojekyll"
+cd "$PAGES_DIR"
 git init -q -b gh-pages
 git config user.email "deploy@local"
 git config user.name "deploy-bot"

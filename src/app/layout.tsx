@@ -5,7 +5,7 @@ import "./globals.css";
 import { Toaster } from "@/components/ui/sonner";
 
 /** Override with NEXT_PUBLIC_SITE_URL when building for other hosts (e.g. GitHub Pages) */
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://afsaneh-karami.ir";
+const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://afsaneh-karami.ir").replace(/\/+$/, "");
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

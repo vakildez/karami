@@ -14,7 +14,7 @@ import { FloatingCall } from "@/components/site/floating-call";
 import { ScrollProgress } from "@/components/site/scroll-progress";
 
 /** Override with NEXT_PUBLIC_SITE_URL when building for other hosts (e.g. GitHub Pages) */
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://afsaneh-karami.ir";
+const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://afsaneh-karami.ir").replace(/\/+$/, "");
 
 /* ------------------------------------------------------------------ */
 /* FAQPage schema — must stay in sync with src/components/site/faq.tsx */
