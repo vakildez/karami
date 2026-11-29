@@ -4,7 +4,8 @@ import "@fontsource-variable/noto-naskh-arabic";
 import "./globals.css";
 import { Toaster } from "@/components/ui/sonner";
 
-const SITE_URL = "https://afsaneh-karami.ir";
+/** Override with NEXT_PUBLIC_SITE_URL when building for other hosts (e.g. GitHub Pages) */
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://afsaneh-karami.ir";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

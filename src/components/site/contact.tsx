@@ -69,7 +69,13 @@ export function Contact() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(form),
       });
-      const data = await res.json();
+      let data: { ok?: boolean; message?: string; error?: string; errors?: Record<string, string> } = {};
+      try {
+        data = await res.json();
+      } catch {
+        // Non-JSON response → static hosting (e.g. GitHub Pages) without API
+        throw new Error("static-host");
+      }
 
       if (res.ok && data.ok) {
         toast.success(data.message);
@@ -81,7 +87,16 @@ export function Contact() {
         toast.error(data.error ?? "ثبت درخواست انجام نشد. لطفاً تلفنی تماس بگیرید.");
       }
     } catch {
-      toast.error("ارتباط با سرور برقرار نشد. لطفاً تلفنی تماس بگیرید.");
+      // API unavailable (static hosting): open WhatsApp with the prefilled request
+      const text =
+        `درخواست مشاوره حقوقی\n` +
+        `نام و نام خانوادگی: ${form.name}\n` +
+        `شماره تماس: ${form.phone}\n` +
+        `موضوع پرونده: ${form.subject}\n` +
+        `شرح موضوع: ${form.message}`;
+      window.open(`https://wa.me/989391806355?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+      toast.info("درخواست شما در واتس‌اپ آماده شد؛ ارسال پیام را تأیید کنید تا در اولین فرصت پیگیری شود.");
+      setForm(INITIAL);
     } finally {
       setLoading(false);
     }

@@ -13,7 +13,8 @@ import { Footer } from "@/components/site/footer";
 import { FloatingCall } from "@/components/site/floating-call";
 import { ScrollProgress } from "@/components/site/scroll-progress";
 
-const SITE_URL = "https://afsaneh-karami.ir";
+/** Override with NEXT_PUBLIC_SITE_URL when building for other hosts (e.g. GitHub Pages) */
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://afsaneh-karami.ir";
 
 /* ------------------------------------------------------------------ */
 /* FAQPage schema — must stay in sync with src/components/site/faq.tsx */

@@ -1,11 +1,13 @@
 import type { MetadataRoute } from "next";
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://afsaneh-karami.ir";
+
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://afsaneh-karami.ir/sitemap.xml",
+    sitemap: `${SITE_URL}/sitemap.xml`,
   };
 }
